@@ -12,7 +12,7 @@ Este es mi sitio web personal desarrollado con HTML y CSS.
 - Estilo minimalista y personalizado
 
 ## Prueba
-https://laut1nr.github.io/Mi-Sitio-Web/#SobreMi)
+https://laut1nr.github.io/Mi-Sitio-Web/
 
 ---
 
