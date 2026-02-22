@@ -1,0 +1,403 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* ======== ESTILOS GENERALES ======== */
+
+:root {
+    --bg-main: #0A0A0A;
+    --bg-alt: #010101;
+    --primary: #8B5A2B;   /* tierra */
+    --accent: #C2410C;    /* fuego */
+    --text-main: #E5E5E5;
+    --text-muted: #9CA3AF;
+}
+*{
+    box-sizing: border-box;
+}
+body {
+    max-width: 100%;
+    margin: 0;
+    padding-top: 30px;
+    background-image: url('../imagen/Fondo.png');
+    background-size: auto;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.80);
+    background-blend-mode: multiply;
+    color: var(--text-main);
+    font-family: "Inter", sans-serif;
+}
+
+/* ======== HEADER ======== */
+header {
+    font-family: "Anton", sans-serif;
+    text-shadow: 3px 3px 0 #000;
+    color: var(--text-main);
+    font-size: 64px;
+    text-align: center;
+    letter-spacing: 3px;
+}
+
+header p {
+    font-size: 32px;
+    background-color: var(--bg-alt);
+    color: var(--accent);
+    display: inline-block;
+    padding-bottom: 80px;
+    border-bottom: 2px solid var(--text-main);
+}
+
+header span {
+    color: greenyellow;
+}
+
+/* ======== MENÚ ======== */
+nav ul {
+    font-family: "Anton", sans-serif;
+    font-size: 35px;
+    background-color: var(--bg-alt);
+    letter-spacing: 2px;
+    text-align: center;
+    list-style: none;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap; /* <-- importante para móvil */
+    justify-content: center;
+    gap: 80px;
+}
+
+nav a {
+    color: var(--text-main);
+    text-decoration: none;
+}
+nav a:hover{
+    color: var(--accent);
+}
+
+#Menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid var(--text-main);
+}
+
+/* ======== MAIN ======== */
+main {
+    background-color: transparent;
+    color: var(--text-main);
+    width: 80%;
+    padding: 15px;
+    margin-left: 10%;
+}
+.SobreMi-contenido{
+    background-color: var(--bg-alt);
+    color: var(--text-main);
+    width: 80%;
+    padding: 30px;
+    margin-left: 10%;
+    margin-bottom: 100px;
+    border-left: 4px solid var(--primary);
+}
+
+.SobreMi-contenido h1 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+.SobreMi-contenido h3 {
+    font-family: "Anton", sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+.SobreMi-contenido p {
+    font-size: 20px;
+    color: var(--text-muted);
+    text-align: left;
+}
+
+/* ======== SECCIONES SOBRE MI ======== */
+
+.Deportes-contenido{
+    background-color: var(--bg-alt);
+    color: var(--text-main);
+    width: 80%;
+    padding: 30px;
+    margin-left: 10%;
+    margin-bottom: 100px;
+    border-left: 4px solid var(--primary);
+}
+
+.Deportes-contenido h2 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+.Deportes-contenido p {
+    font-size: 20px;
+    color: var(--text-muted);
+    text-align: left;
+}
+
+.Deportes{
+    display: flex;
+}
+
+.Deportes img{
+    width: 50%;
+    max-width: 600px;
+    height: 100%;
+    padding-top: 40px;
+    
+}
+
+.Futbol{
+    display: flex;
+    text-align: right;
+    padding-top: 30px;
+}
+
+.Futbol img{
+    width: 50%;
+    max-width: 600px;
+    height: 100%;
+    padding-top: 30px;
+    padding-right: 30px;
+}
+
+.Futbol2{
+    display: flex;
+    padding-top: 30px;
+}
+
+.Futbol2 img{
+    width: 40%;
+    max-width: 600px;
+    height: 100%;
+    padding-top: 40px;
+    padding-left: 30px;
+}
+
+.Peliculas-contenido{
+    background-color: var(--bg-alt);
+    color: var(--text-main);
+    width: 80%;
+    padding: 30px;
+    margin-left: 10%;
+    margin-bottom: 100px;
+    border-left: 4px solid var(--primary);
+}
+
+.Peliculas-contenido h2 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+.Peliculas-contenido h3{
+    font-family: "Anton", sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+.Peliculas-contenido p {
+    font-size: 20px;
+    color: var(--text-muted);
+    text-align: left;
+}
+
+.Peliculas-Terror{
+    display: flex;
+}
+
+.Peliculas-Terror img{
+    width: 50%;
+    max-width: 600px;
+    height: 100%;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.Peliculas-Terror2{
+    display: flex;
+    text-align: right;
+    padding-top: 30px;
+}
+
+.Peliculas-Terror2 img{
+    width: 50%;
+    max-width: 600px;
+    height: 100%;
+    padding-top: 40px;
+    padding-right: 30px;
+}
+
+.Peliculas-Terror3{
+    display: flex;
+    padding-top: 30px;
+}
+
+.Peliculas-Terror3 img{
+    width: 45%;
+    max-width: 600px;
+    height: 100%;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+.Juegos-contenido{
+    background-color: var(--bg-alt);
+    color: var(--text-main);
+    width: 80%;
+    padding: 30px;
+    margin-left: 10%;
+    margin-bottom: 100px;
+    border-left: 4px solid var(--primary);
+}
+
+.Juegos-contenido h2 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+.Juegos-contenido p {
+    font-size: 20px;
+    color: var(--text-muted);
+    text-align: left;
+}
+
+.Juegos-contenido img{
+    width: 100%;
+    height: 100%;
+}
+
+.Mobile{
+    display: none;
+}
+
+/* ======== FOOTER ======== */
+footer {
+    width: 100%; /* antes: 1150px */
+    background-color: #000;
+    color: var(--text-muted);
+    font-size: 20px;
+    padding: 15px;
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid var(--text-main);
+}
+footer a{
+    text-decoration: none;
+    color:ghostwhite;
+}
+footer a:hover{
+    color: lightgray;
+}
+footer a:active{
+    color: grey;
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+    
+    body {
+        padding-top: 120px; /* más espacio para el menú fijo */
+        background-color: rgba(0, 0, 0, 0.85);
+    }
+
+    header {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 18px;
+        padding-bottom: 30px;
+    }
+
+    /* ===== MENÚ ===== */
+    nav ul {
+        font-size: 18px;
+        gap: 20px;
+        padding: 10px 5px;
+    }
+
+    /* ===== CONTENIDO GENERAL ===== */
+    main,
+    .SobreMi-contenido,
+    .Deportes-contenido,
+    .Peliculas-contenido,
+    .Juegos-contenido {
+        width: 100%;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 20px;
+    }
+
+    /* ===== TEXTOS ===== */
+    p {
+        font-size: 16px !important;
+    }
+
+    h1 {
+        font-size: 30px !important;
+    }
+
+    h2 {
+        font-size: 26px !important;
+    }
+
+    h3 {
+        font-size: 22px !important;
+    }
+
+    /* ===== SECCIONES FLEX ===== */
+    .Deportes,
+    .Futbol,
+    .Futbol2,
+    .Peliculas-Terror,
+    .Peliculas-Terror2,
+    .Peliculas-Terror3,
+    .Juegos-contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .Deportes img,
+    .Futbol img,
+    .Futbol2 img,
+    .Peliculas-Terror img,
+    .Peliculas-Terror2 img,
+    .Peliculas-Terror3 img,
+    .Juegos-contenido img {
+        width: 80%;
+        max-width: 500px;
+        padding: 10px 0;
+    }
+
+    .Desktop {
+        display: none;
+    }
+
+    .Mobile {
+        display: block;
+    }
+
+    .Futbol2 p,
+    .Peliculas-Terror2 p {
+        padding-left: 0;
+    }
+
+    footer {
+        font-size: 16px;
+    }
+}
