@@ -11,8 +11,8 @@ Este es mi sitio web personal desarrollado con HTML y CSS.
 - Adaptado para móvil y escritorio
 - Estilo minimalista y personalizado
 
-## Demo
-(Agrega aquí el link cuando actives GitHub Pages)
+## Prueba
+https://laut1nr.github.io/Mi-Sitio-Web/#SobreMi)
 
 ---
 
