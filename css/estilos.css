@@ -1,12 +1,13 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-/* ======== ESTILOS GENERALES ======== */
+
+/* == ESTILOS GENERALES == */
 
 :root {
     --bg-main: #0A0A0A;
     --bg-alt: #010101;
-    --primary: #8B5A2B;   /* tierra */
-    --accent: #C2410C;    /* fuego */
+    --primary: #8B5A2B;
+    --accent: #C2410C;
     --text-main: #E5E5E5;
     --text-muted: #9CA3AF;
 }
@@ -26,7 +27,7 @@ body {
     font-family: "Inter", sans-serif;
 }
 
-/* ======== HEADER ======== */
+/* == HEADER == */
 header {
     font-family: "Anton", sans-serif;
     text-shadow: 3px 3px 0 #000;
@@ -49,7 +50,7 @@ header span {
     color: greenyellow;
 }
 
-/* ======== MENÚ ======== */
+/* == MENÚ == */
 nav ul {
     font-family: "Anton", sans-serif;
     font-size: 35px;
@@ -60,7 +61,7 @@ nav ul {
     margin: 0;
     padding: 10px;
     display: flex;
-    flex-wrap: wrap; /* <-- importante para móvil */
+    flex-wrap: wrap;
     justify-content: center;
     gap: 80px;
 }
@@ -82,7 +83,7 @@ nav a:hover{
     border-bottom: 1px solid var(--text-main);
 }
 
-/* ======== MAIN ======== */
+/* == MAIN == */
 main {
     background-color: transparent;
     color: var(--text-main);
@@ -120,7 +121,7 @@ main {
     text-align: left;
 }
 
-/* ======== SECCIONES SOBRE MI ======== */
+/* == SECCIONES SOBRE MI == */
 
 .Deportes-contenido{
     background-color: var(--bg-alt);
@@ -285,9 +286,9 @@ main {
     display: none;
 }
 
-/* ======== FOOTER ======== */
+/* == FOOTER == */
 footer {
-    width: 100%; /* antes: 1150px */
+    width: 100%;
     background-color: #000;
     color: var(--text-muted);
     font-size: 20px;
@@ -307,11 +308,11 @@ footer a:active{
     color: grey;
 }
 
-/* ======== RESPONSIVE ======== */
+/* == RESPONSIVE == */
 @media (max-width: 768px) {
     
     body {
-        padding-top: 120px; /* más espacio para el menú fijo */
+        padding-top: 120px;
         background-color: rgba(0, 0, 0, 0.85);
     }
 
@@ -324,14 +325,14 @@ footer a:active{
         padding-bottom: 30px;
     }
 
-    /* ===== MENÚ ===== */
+    /* == MENÚ == */
     nav ul {
         font-size: 18px;
         gap: 20px;
         padding: 10px 5px;
     }
 
-    /* ===== CONTENIDO GENERAL ===== */
+    /* == CONTENIDO GENERAL == */
     main,
     .SobreMi-contenido,
     .Deportes-contenido,
@@ -343,7 +344,7 @@ footer a:active{
         padding: 20px;
     }
 
-    /* ===== TEXTOS ===== */
+    /* == TEXTOS == */
     p {
         font-size: 16px !important;
     }
@@ -360,7 +361,7 @@ footer a:active{
         font-size: 22px !important;
     }
 
-    /* ===== SECCIONES FLEX ===== */
+    /* == SECCIONES FLEX == */
     .Deportes,
     .Futbol,
     .Futbol2,
